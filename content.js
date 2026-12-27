@@ -132,7 +132,7 @@ const FAQ = {
     { q: 'How do I mark the box stop?', a: 'Automatically (car stationary ~2 s near the box) or by hand: the <b>2nd</b> volume press, or the MARK BOX button in pit-wall mode. The BOX ✓ badge appears.' },
     { q: 'km/h or mph?', a: 'Both: Settings → UNITS. It only changes the display; internally everything is km/h.' },
     { q: 'What’s free and what’s PitPace Pro?', a: '<b>Free:</b> core timer, 1 track, volume markers, history, units, background GPS. <b>Pro:</b> adaptive guidance, speed alarm, multiple tracks + import/export, history CSV, GPS diagnostics.' },
-    { q: 'Is there an iPhone version?', a: 'Coming soon. For now Android is available. (There is also a separate browser/PWA version, without the volume buttons and background GPS.)' },
+    { q: 'Is there an iPhone version?', a: 'Coming soon. For now Android is available.' },
     { q: 'Something went wrong — how do I report it?', a: 'Settings → DIAGNOSTICS → Export error log, and send the file to am@andreamaselli.com.' },
   ],
   it: [
@@ -150,7 +150,7 @@ const FAQ = {
     { q: 'Come marco la sosta al box?', a: 'In automatico (auto ferma ~2 s vicino al box) o a mano: la <b>2ª</b> pressione del tasto volume, o il pulsante MARK BOX in pit-wall. Compare il badge BOX ✓.' },
     { q: 'km/h o mph?', a: 'Entrambi: Impostazioni → UNITS. Cambia solo la visualizzazione; internamente è sempre km/h.' },
     { q: 'Cosa è gratis e cosa è PitPace Pro?', a: '<b>Gratis:</b> timer core, 1 tracciato, marker volume, storico, unità, GPS background. <b>Pro:</b> guida adattiva, speed alarm, tracciati multipli + import/export, export CSV, diagnostica GPS.' },
-    { q: 'Esiste la versione iPhone?', a: 'In arrivo. Per ora è disponibile Android. (Esiste anche una versione browser/PWA separata, senza i tasti volume e il GPS in background.)' },
+    { q: 'Esiste la versione iPhone?', a: 'In arrivo. Per ora è disponibile Android.' },
     { q: 'Qualcosa è andato storto: come segnalo un bug?', a: 'Impostazioni → DIAGNOSTICS → Export error log, e invia il file a am@andreamaselli.com.' },
   ],
 };
