@@ -1,0 +1,10 @@
+# File del repo da non pubblicare sul sito
+.git
+.gitignore
+.assetsignore
+.wrangler
+.dev.vars*
+.env*
+node_modules
+wrangler.jsonc
+*.md
